@@ -1,0 +1,39 @@
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Presentation.deps.json
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Presentation.dll
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Presentation.pdb
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Domain.dll
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Service.Abstraction.dll
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Shared.dll
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Service.Abstraction.pdb
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Domain.pdb
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\bin\Debug\net9.0\Shared.pdb
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.csproj.AssemblyReference.cache
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.AssemblyInfoInputs.cache
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.AssemblyInfo.cs
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.csproj.CoreCompileInputs.cache
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.sourcelink.json
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presenta.BC777DBE.Up2Date
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.dll
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\refint\Presentation.dll
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\Presentation.pdb
+D:\charity-volunteering-system\volunteering-system\infrastructure\Presentation\obj\Debug\net9.0\ref\Presentation.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Presentation.deps.json
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Presentation.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Presentation.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Domain.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Service.Abstraction.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Shared.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Service.Abstraction.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Domain.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\bin\Debug\net9.0\Shared.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.csproj.AssemblyReference.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.AssemblyInfoInputs.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.AssemblyInfo.cs
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.csproj.CoreCompileInputs.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presenta.BC777DBE.Up2Date
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\refint\Presentation.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\Presentation.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\infrastructure\Presentation\obj\Debug\net9.0\ref\Presentation.dll

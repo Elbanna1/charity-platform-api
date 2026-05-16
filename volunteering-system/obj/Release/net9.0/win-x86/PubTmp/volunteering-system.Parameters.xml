@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="site64528" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^D:\\charity-volunteering-system\\Slslah\\React-\.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\obj\\Release\\net9\.0\\win-x86\\PubTmp\\Out\\$" />
+  </parameter>
+</parameters>

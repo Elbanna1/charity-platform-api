@@ -1,0 +1,55 @@
+2026-05-09 21:28:46.935 +03:00 [ERR] Failed executing DbCommand (195ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Comments] (
+    [Id] int NOT NULL IDENTITY,
+    [Content] nvarchar(max) NOT NULL,
+    [PostId] int NOT NULL,
+    [UserId] nvarchar(450) NOT NULL,
+    [IsModerated] bit NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [UpdatedAt] datetime2 NULL,
+    [IsDeleted] bit NOT NULL,
+    CONSTRAINT [PK_Comments] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Comments_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_Comments_CommunityPosts_PostId] FOREIGN KEY ([PostId]) REFERENCES [CommunityPosts] ([Id]) ON DELETE CASCADE
+);
+2026-05-09 21:35:33.507 +03:00 [ERR] Failed executing DbCommand (118ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Comments] (
+    [Id] int NOT NULL IDENTITY,
+    [Content] nvarchar(max) NOT NULL,
+    [PostId] int NOT NULL,
+    [UserId] nvarchar(450) NOT NULL,
+    [IsModerated] bit NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [UpdatedAt] datetime2 NULL,
+    [IsDeleted] bit NOT NULL,
+    CONSTRAINT [PK_Comments] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Comments_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_Comments_CommunityPosts_PostId] FOREIGN KEY ([PostId]) REFERENCES [CommunityPosts] ([Id]) ON DELETE CASCADE
+);
+2026-05-09 21:37:27.193 +03:00 [ERR] Failed executing DbCommand (186ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Reactions] (
+    [Id] int NOT NULL IDENTITY,
+    [PostId] int NULL,
+    [CommentId] int NULL,
+    [UserId] nvarchar(450) NOT NULL,
+    [ReactionType] nvarchar(max) NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [UpdatedAt] datetime2 NULL,
+    [IsDeleted] bit NOT NULL,
+    CONSTRAINT [PK_Reactions] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Reactions_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]),
+    CONSTRAINT [FK_Reactions_Comments_CommentId] FOREIGN KEY ([CommentId]) REFERENCES [Comments] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_Reactions_CommunityPosts_PostId] FOREIGN KEY ([PostId]) REFERENCES [CommunityPosts] ([Id]) ON DELETE CASCADE
+);
+2026-05-09 22:21:14.316 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-05-09 22:21:16.801 +03:00 [INF] Hangfire SQL objects installed.
+2026-05-09 22:21:21.556 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: db48756.public.databaseasp.net@db48756'
+2026-05-09 22:21:21.556 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-05-09 22:21:21.557 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 8
+    Listening queues: 'critical', 'default', 'heavy'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-05-09 22:21:21.765 +03:00 [INF] Server desktop-9lg5hdk:14208:50bbc778 successfully announced in 129.7386 ms
+2026-05-09 22:21:21.768 +03:00 [INF] Server desktop-9lg5hdk:14208:50bbc778 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-05-09 22:21:21.774 +03:00 [INF] Server desktop-9lg5hdk:14208:50bbc778 all the dispatchers started

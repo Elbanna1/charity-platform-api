@@ -1,0 +1,745 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\presentation\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|solutionrelative:infrastructure\\presentation\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminUsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D2FE14-58B4-49B2-BF3E-D3246235DB91}|volunteering-system\\volunteering-system.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\volunteering-system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{62D2FE14-58B4-49B2-BF3E-D3246235DB91}|volunteering-system\\volunteering-system.csproj|solutionrelative:volunteering-system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\persistence\\migrations\\20260515175257_or[e.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\migrations\\20260515175257_or[e.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260514094138_hfff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\presentation\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|solutionrelative:infrastructure\\presentation\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D2FE14-58B4-49B2-BF3E-D3246235DB91}|volunteering-system\\volunteering-system.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\volunteering-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D2FE14-58B4-49B2-BF3E-D3246235DB91}|volunteering-system\\volunteering-system.csproj|solutionrelative:volunteering-system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D2FE14-58B4-49B2-BF3E-D3246235DB91}|volunteering-system\\volunteering-system.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\volunteering-system\\controllers\\communitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D2FE14-58B4-49B2-BF3E-D3246235DB91}|volunteering-system\\volunteering-system.csproj|solutionrelative:volunteering-system\\controllers\\communitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\presentation\\controllers\\campaignscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|solutionrelative:infrastructure\\presentation\\controllers\\campaignscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\presentation\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3AFCD9E-F890-47E0-8BCF-5A6420AA9B1B}|infrastructure\\Presentation\\Presentation.csproj|solutionrelative:infrastructure\\presentation\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\service.abstraction\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|solutionrelative:core\\service.abstraction\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664EA378-5561-4216-8BE1-DFC7AFB7BA31}|Shared\\Shared.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\shared\\dtos\\beneficiary\\beneficiarydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664EA378-5561-4216-8BE1-DFC7AFB7BA31}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\beneficiary\\beneficiarydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\service.abstraction\\ibeneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|solutionrelative:core\\service.abstraction\\ibeneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\service.abstraction\\iaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|solutionrelative:core\\service.abstraction\\iaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\communityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\communityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\campaignimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\campaignimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\campaigncomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\campaigncomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\campaign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\campaign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\campaignupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\campaignupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\domain\\entities\\campaigninteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{073FCE44-197D-4D95-99FA-8F1E9919CA6C}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entities\\campaigninteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664EA378-5561-4216-8BE1-DFC7AFB7BA31}|Shared\\Shared.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\shared\\dtos\\campaign\\updatecampaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664EA378-5561-4216-8BE1-DFC7AFB7BA31}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\campaign\\updatecampaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664EA378-5561-4216-8BE1-DFC7AFB7BA31}|Shared\\Shared.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\shared\\dtos\\campaign\\campaignresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664EA378-5561-4216-8BE1-DFC7AFB7BA31}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\campaign\\campaignresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\service.abstraction\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20FE1C35-3688-4B93-88B7-15899D6882A5}|Core\\Service.Abstraction\\Service.Abstraction.csproj|solutionrelative:core\\service.abstraction\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\persistence\\configuration\\campaignconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\configuration\\campaignconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\mapping\\adminmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\mapping\\adminmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\mapping\\campaignmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\mapping\\campaignmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\persistence\\seeding\\defaultrolesandadminseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\seeding\\defaultrolesandadminseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260509182818_intialwe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\core\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261A4FB5-2D7C-4D02-94C0-4C3FA2FA3A2A}|Core\\Services\\Services.csproj|solutionrelative:core\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|d:\\charity-volunteering-system\\slslah\\react-.net-charityplatform\\charity-platform-api-main\\infrastructure\\persistence\\migrations\\20260514115424_intilcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F66116E-2D1A-4D0C-AFA2-902B0B86E6EA}|infrastructure\\Persistence\\Persistence.csproj|solutionrelative:infrastructure\\persistence\\migrations\\20260514115424_intilcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminFinancialsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminDashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminCampaignsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminBeneficiariesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-16T14:35:19.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260515175257_or[e.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Migrations\\20260515175257_or[e.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Persistence\\Migrations\\20260515175257_or[e.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Migrations\\20260515175257_or[e.cs",
+              "RelativeToolTip": "infrastructure\\Persistence\\Migrations\\20260515175257_or[e.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T17:52:58.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminUsersController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminUsersController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminUsersController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminUsersController.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminUsersController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:19:18.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AIController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\AIController.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Presentation\\Controllers\\AIController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\AIController.cs",
+              "RelativeToolTip": "infrastructure\\Presentation\\Controllers\\AIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:25:19.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\UserRole.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\UserRole.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:39:17.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\appsettings.json",
+              "RelativeDocumentMoniker": "volunteering-system\\appsettings.json",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\appsettings.json",
+              "RelativeToolTip": "volunteering-system\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-10T06:45:43.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\AuthService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\AuthService.cs",
+              "RelativeToolTip": "Core\\Services\\AuthService.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAUwLYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T07:27:57.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AIService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\AIService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\AIService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\AIService.cs",
+              "RelativeToolTip": "Core\\Services\\AIService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA4wCYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:21:46.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AdminFinancialsController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminFinancialsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminFinancialsController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminFinancialsController.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminFinancialsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:19:14.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260514094138_hfff.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260514094138_hfff.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260514094138_hfff.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260514094138_hfff.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260514094138_hfff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:41:39.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20260514115424_intilcreate.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Migrations\\20260514115424_intilcreate.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Persistence\\Migrations\\20260514115424_intilcreate.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Migrations\\20260514115424_intilcreate.cs",
+              "RelativeToolTip": "infrastructure\\Persistence\\Migrations\\20260514115424_intilcreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:54:24.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminDashboardController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminDashboardController.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:19:08.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AdminCampaignsController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminCampaignsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminCampaignsController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminCampaignsController.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminCampaignsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:11:13.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Presentation\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "infrastructure\\Presentation\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:19:03.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AdminBeneficiariesController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminBeneficiariesController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminBeneficiariesController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminBeneficiariesController.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Presentation\\Controllers\\AdminBeneficiariesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:18:56.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\Program.cs",
+              "RelativeDocumentMoniker": "volunteering-system\\Program.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\Program.cs",
+              "RelativeToolTip": "volunteering-system\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwE8AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:42:23.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CommunityController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\Controllers\\CommunityController.cs",
+              "RelativeDocumentMoniker": "volunteering-system\\Controllers\\CommunityController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\volunteering-system\\Controllers\\CommunityController.cs",
+              "RelativeToolTip": "volunteering-system\\Controllers\\CommunityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:42:58.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BeneficiaryDtos.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Shared\\DTOs\\Beneficiary\\BeneficiaryDtos.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\Beneficiary\\BeneficiaryDtos.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Shared\\DTOs\\Beneficiary\\BeneficiaryDtos.cs",
+              "RelativeToolTip": "Shared\\DTOs\\Beneficiary\\BeneficiaryDtos.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA3wEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:50:39.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CampaignService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\CampaignService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\CampaignService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\CampaignService.cs",
+              "RelativeToolTip": "Core\\Services\\CampaignService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:50:24.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CampaignsController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\CampaignsController.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Presentation\\Controllers\\CampaignsController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\CampaignsController.cs",
+              "RelativeToolTip": "infrastructure\\Presentation\\Controllers\\CampaignsController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:04:50.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICampaignService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\ICampaignService.cs",
+              "RelativeDocumentMoniker": "Core\\Service.Abstraction\\ICampaignService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\ICampaignService.cs",
+              "RelativeToolTip": "Core\\Service.Abstraction\\ICampaignService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:31:42.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BeneficiaryController.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\BeneficiaryController.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Presentation\\Controllers\\BeneficiaryController.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Presentation\\Controllers\\BeneficiaryController.cs",
+              "RelativeToolTip": "infrastructure\\Presentation\\Controllers\\BeneficiaryController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAkwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:44:43.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\AdminService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\AdminService.cs",
+              "RelativeToolTip": "Core\\Services\\AdminService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwBYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:21:30.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\FileService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\FileService.cs",
+              "RelativeToolTip": "Core\\Services\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:27:51.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IBeneficiaryService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\IBeneficiaryService.cs",
+              "RelativeDocumentMoniker": "Core\\Service.Abstraction\\IBeneficiaryService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\IBeneficiaryService.cs",
+              "RelativeToolTip": "Core\\Service.Abstraction\\IBeneficiaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:47:17.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BeneficiaryService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\BeneficiaryService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\BeneficiaryService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\BeneficiaryService.cs",
+              "RelativeToolTip": "Core\\Services\\BeneficiaryService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA4wCEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:15:23.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\ApplicationUser.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:49:30.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAIService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\IAIService.cs",
+              "RelativeDocumentMoniker": "Core\\Service.Abstraction\\IAIService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\IAIService.cs",
+              "RelativeToolTip": "Core\\Service.Abstraction\\IAIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:24:33.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Services.csproj",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\Services.csproj",
+              "RelativeDocumentMoniker": "Core\\Services\\Services.csproj",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\Services.csproj",
+              "RelativeToolTip": "Core\\Services\\Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-10T06:43:53.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CampaignComment.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignComment.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\CampaignComment.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignComment.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\CampaignComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:11:42.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CampaignImage.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignImage.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\CampaignImage.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignImage.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\CampaignImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:11:44.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CommunityService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\CommunityService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\CommunityService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\CommunityService.cs",
+              "RelativeToolTip": "Core\\Services\\CommunityService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAOkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T03:56:09.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CampaignUpdate.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignUpdate.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\CampaignUpdate.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignUpdate.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\CampaignUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:11:27.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CampaignInteraction.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignInteraction.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\CampaignInteraction.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\CampaignInteraction.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\CampaignInteraction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:11:53.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Campaign.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\Campaign.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entities\\Campaign.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Domain\\Entities\\Campaign.cs",
+              "RelativeToolTip": "Core\\Domain\\Entities\\Campaign.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:20:35.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CampaignConfiguration.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Configuration\\CampaignConfiguration.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Persistence\\Configuration\\CampaignConfiguration.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Configuration\\CampaignConfiguration.cs",
+              "RelativeToolTip": "infrastructure\\Persistence\\Configuration\\CampaignConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA5wB0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:25:10.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\IAdminService.cs",
+              "RelativeDocumentMoniker": "Core\\Service.Abstraction\\IAdminService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Service.Abstraction\\IAdminService.cs",
+              "RelativeToolTip": "Core\\Service.Abstraction\\IAdminService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:25:53.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CampaignResponseDto.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Shared\\DTOs\\Campaign\\CampaignResponseDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\Campaign\\CampaignResponseDto.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Shared\\DTOs\\Campaign\\CampaignResponseDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\Campaign\\CampaignResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:29:18.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UpdateCampaignDto.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Shared\\DTOs\\Campaign\\UpdateCampaignDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\Campaign\\UpdateCampaignDto.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Shared\\DTOs\\Campaign\\UpdateCampaignDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\Campaign\\UpdateCampaignDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:46:24.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AdminMappingProfile.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\Mapping\\AdminMappingProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Mapping\\AdminMappingProfile.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\Mapping\\AdminMappingProfile.cs",
+              "RelativeToolTip": "Core\\Services\\Mapping\\AdminMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:23:23.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\DependencyInjection.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\DependencyInjection.cs",
+              "RelativeToolTip": "Core\\Services\\DependencyInjection.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA4wDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:23:13.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Persistence\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "infrastructure\\Persistence\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:22:22.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CampaignMappingProfile.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\Mapping\\CampaignMappingProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Mapping\\CampaignMappingProfile.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\Mapping\\CampaignMappingProfile.cs",
+              "RelativeToolTip": "Core\\Services\\Mapping\\CampaignMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:21:15.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DefaultRolesAndAdminSeeder.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Seeding\\DefaultRolesAndAdminSeeder.cs",
+              "RelativeDocumentMoniker": "infrastructure\\Persistence\\Seeding\\DefaultRolesAndAdminSeeder.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\infrastructure\\Persistence\\Seeding\\DefaultRolesAndAdminSeeder.cs",
+              "RelativeToolTip": "infrastructure\\Persistence\\Seeding\\DefaultRolesAndAdminSeeder.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwDIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:38:11.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\EmailService.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\Slslah\\React-.Net-CharityPlatForm\\charity-platform-api-main\\Core\\Services\\EmailService.cs",
+              "RelativeToolTip": "Core\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T05:02:00.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260509182818_intialwe.cs",
+              "DocumentMoniker": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260509182818_intialwe.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260509182818_intialwe.cs",
+              "ToolTip": "D:\\charity-volunteering-system\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260509182818_intialwe.cs",
+              "RelativeToolTip": "..\\..\\..\\volunteering-system\\infrastructure\\Persistence\\Migrations\\20260509182818_intialwe.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:28:18.988Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

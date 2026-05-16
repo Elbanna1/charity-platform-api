@@ -1,0 +1,31 @@
+D:\charity-volunteering-system\volunteering-system\Shared\bin\Debug\net9.0\Shared.deps.json
+D:\charity-volunteering-system\volunteering-system\Shared\bin\Debug\net9.0\Shared.dll
+D:\charity-volunteering-system\volunteering-system\Shared\bin\Debug\net9.0\Shared.pdb
+D:\charity-volunteering-system\volunteering-system\Shared\bin\Debug\net9.0\Domain.dll
+D:\charity-volunteering-system\volunteering-system\Shared\bin\Debug\net9.0\Domain.pdb
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.csproj.AssemblyReference.cache
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.AssemblyInfoInputs.cache
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.AssemblyInfo.cs
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.csproj.CoreCompileInputs.cache
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.sourcelink.json
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.csproj.Up2Date
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.dll
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\refint\Shared.dll
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\Shared.pdb
+D:\charity-volunteering-system\volunteering-system\Shared\obj\Debug\net9.0\ref\Shared.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\bin\Debug\net9.0\Shared.deps.json
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\bin\Debug\net9.0\Shared.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\bin\Debug\net9.0\Shared.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\bin\Debug\net9.0\Domain.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\bin\Debug\net9.0\Domain.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.csproj.AssemblyReference.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.AssemblyInfoInputs.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.AssemblyInfo.cs
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.csproj.CoreCompileInputs.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.csproj.Up2Date
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\refint\Shared.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\Shared.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Shared\obj\Debug\net9.0\ref\Shared.dll

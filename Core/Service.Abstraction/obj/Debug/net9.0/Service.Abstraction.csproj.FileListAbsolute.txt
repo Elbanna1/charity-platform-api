@@ -1,0 +1,35 @@
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Service.Abstraction.deps.json
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Service.Abstraction.dll
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Service.Abstraction.pdb
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Domain.dll
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Shared.dll
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Shared.pdb
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\bin\Debug\net9.0\Domain.pdb
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.csproj.AssemblyReference.cache
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.AssemblyInfoInputs.cache
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.AssemblyInfo.cs
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.csproj.CoreCompileInputs.cache
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.sourcelink.json
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service..33BE1179.Up2Date
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.dll
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\refint\Service.Abstraction.dll
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.pdb
+D:\charity-volunteering-system\volunteering-system\Core\Service.Abstraction\obj\Debug\net9.0\ref\Service.Abstraction.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Service.Abstraction.deps.json
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Service.Abstraction.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Service.Abstraction.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Domain.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Shared.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Shared.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\bin\Debug\net9.0\Domain.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.csproj.AssemblyReference.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.AssemblyInfoInputs.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.AssemblyInfo.cs
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.csproj.CoreCompileInputs.cache
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service..33BE1179.Up2Date
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\refint\Service.Abstraction.dll
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\Service.Abstraction.pdb
+D:\صنعه\Fullstack Projects\React+.Net CharityPlatForm\charity-platform-api-main\Core\Service.Abstraction\obj\Debug\net9.0\ref\Service.Abstraction.dll
